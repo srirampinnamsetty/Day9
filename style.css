@@ -1,0 +1,54 @@
+body{  
+    height: 700px;
+    display: flex;
+    
+}
+.container{
+    width: 800px;
+    height: 500px;
+    /* border: 2px solid black; */
+    margin-top: 140px;
+    margin-left: 340px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    transition: all 0.5s linear;
+    
+}
+.car{
+    height: 170px;
+    width: 170px;
+    border: 1px whitesmoke;
+    margin-left: 10px;
+    margin-top: 30px;
+    margin-right: 10px; 
+}
+img{
+    width: 100%;
+    height:100%;
+}
+.car:hover img{
+    display:none;
+}
+.container :hover .p1{
+    opacity:1 ;
+        
+}
+h3{
+    opacity:0;
+    
+}
+.p1{
+    color:rgb(254, 2, 2);
+    font-size: 20px;
+    padding-left: 5px;
+    justify-content: start;
+}
+.container :hover .p11{
+    opacity:1;
+}
+.p11{
+    opacity:0;
+    padding: 0px;
+    color:  brown;
+}
